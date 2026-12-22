@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru" translate="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="google" content="notranslate">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>True Positive</title>
+  <meta name="description" content="Free SOC alert triage simulator. Work a night shift in a SIEM console: attack, benign or false positive? 35 realistic scenarios, RU/EN.">
+  <meta name="theme-color" content="#0a0e13">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="True Positive: SOC triage simulator">
+  <meta property="og:description" content="Work a night shift in a SIEM console. Attack, benign or false positive? 35 realistic scenarios across AD, EDR, web, network and mail.">
+  <meta property="og:url" content="https://danc3z.github.io/true-positive/">
+  <meta property="og:image" content="https://danc3z.github.io/true-positive/assets/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://danc3z.github.io/true-positive/assets/preview.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="splash" class="splash" role="button" tabindex="0" aria-label="Start">
+    <div class="splash-inner">
+      <pre id="boot" class="boot"></pre>
+      <div id="logo" class="logo" aria-hidden="true">
+        <div class="logo-title" data-text="TRUE POSITIVE">TRUE POSITIVE</div>
+        <div class="logo-sub"><span>SOC TRIAGE SIMULATOR</span></div>
+        <div class="logo-clock">03:00</div>
+      </div>
+      <div id="press" class="press"></div>
+    </div>
+    <div class="scan"></div>
+  </div>
+
+  <header class="topbar">
+    <button class="brand" type="button" data-view="inc"><span class="dot"></span>TRUE&nbsp;POSITIVE <span class="sub">SIEM</span></button>
+    <form class="gsearch" id="gsearch" autocomplete="off">
+      <svg viewBox="0 0 24 24" width="16" height="16"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="gq" type="search" data-i18n-ph="search_ph" placeholder="Поиск событий: EventID=4625 user=*">
+      <kbd>/</kbd>
+    </form>
+    <div class="stats">
+      <button class="pill" id="btnCollectors" type="button"><i></i><span data-i18n="collectors">Коллекторы</span>&nbsp;11/11</button>
+      <span class="stat">EPS <b id="eps">2140</b></span>
+      <span class="stat" id="clock">03:00</span>
+      <span class="stat"><span data-i18n="score">Очки</span> <b id="score">0</b></span>
+      <span class="stat"><span data-i18n="alert">Алерт</span> <b id="counter">0/0</b></span>
+      <button class="bell" id="btnBell" type="button" data-i18n-title="notifications" title="Уведомления">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>
+        <b id="bell">0</b>
+      </button>
+      <button class="avatar" id="btnAvatar" type="button" data-i18n-title="profile" title="Профиль">L1</button>
+      <button id="lang" class="lang" type="button" aria-label="Switch language">EN</button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <nav class="rail" aria-label="Sections">
+      <button type="button" class="rail-item" data-view="dash" data-i18n-title="nav_dash" title="Дашборд"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg></button>
+      <button type="button" class="rail-item active" data-view="inc" data-i18n-title="nav_inc" title="Инциденты"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M12 8v5M12 16v.5"/></svg></button>
+      <button type="button" class="rail-item" data-view="events" data-i18n-title="nav_events" title="События"><svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/></svg></button>
+      <button type="button" class="rail-item" data-view="assets" data-i18n-title="nav_assets" title="Активы"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="1"/><rect x="3" y="14" width="18" height="6" rx="1"/><path d="M7 7h.01M7 17h.01"/></svg></button>
+      <button type="button" class="rail-item" data-view="rules" data-i18n-title="nav_rules" title="Правила корреляции"><svg viewBox="0 0 24 24"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg></button>
+      <button type="button" class="rail-item" data-view="reports" data-i18n-title="nav_reports" title="Отчёты"><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></button>
+      <span class="rail-sep"></span>
+      <button type="button" class="rail-item" data-view="settings" data-i18n-title="nav_settings" title="Настройки"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg></button>
+    </nav>
+
+    <div class="content">
+      <main id="app"></main>
+      <footer class="foot" data-i18n="footer">Учебный тренажёр. Все хосты, пользователи и IP вымышлены.</footer>
+    </div>
+  </div>
+
+  <div id="popover" class="popover" hidden></div>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="alerts.js"></script>
+  <script src="alerts-edr.js"></script>
+  <script src="alerts-web.js"></script>
+  <script src="alerts-net.js"></script>
+  <script src="alerts-mail.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+True Positive
+Copyright (c) 2026 danc3z. All rights reserved.
+
+This repository is published so that anyone can play the game for free and
+read the source code. Publishing it does not grant a license to the code or
+the content.
+
+You MAY:
+- play the game online or locally for free, for personal learning;
+- link to the game and the repository, write about it, record videos of it;
+- read the source code for educational purposes.
+
+You MAY NOT, without written permission from the author:
+- copy, modify, redistribute or host the game or any part of it elsewhere;
+- reuse the training scenarios (game/alerts*.js): alert texts, events,
+  enrichment data or explanations;
+- use the game or its content in courses, corporate training, hiring
+  assessments or any paid or commercial product or service.
+
+For licensing and partnership requests, contact the author via GitHub:
+https://github.com/danc3z
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR
+OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
