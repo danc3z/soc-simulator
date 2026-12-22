@@ -1,4 +1,4 @@
-// True Positive: mail and DLP alerts. host = gateway or proxy, user = recipient or sender inside the company.
+// SOC Simulator: mail and DLP alerts. host = gateway or proxy, user = recipient or sender inside the company.
 (function () {
   const R = (ru, en) => ({ ru, en });
 

@@ -67,7 +67,7 @@
       pop_coll: "Источники событий", pop_coll_ok: "в норме", pop_last: "последнее событие",
       pop_bell: "Открытые инциденты", pop_bell_empty: "Открытых инцидентов нет",
       pop_prof: "Аналитик L1, ночная смена", pop_prof_best: "Рекорд", pop_prof_mode: "Режим",
-      csv_name: "true-positive-shift.csv"
+      csv_name: "soc-simulator-shift.csv"
     },
     en: {
       score: "Score", alert: "Alert", collectors: "Collectors", notifications: "Notifications", profile: "Profile",
@@ -128,7 +128,7 @@
       pop_coll: "Event sources", pop_coll_ok: "healthy", pop_last: "last event",
       pop_bell: "Open incidents", pop_bell_empty: "No open incidents",
       pop_prof: "L1 analyst, night shift", pop_prof_best: "Best score", pop_prof_mode: "Mode",
-      csv_name: "true-positive-shift.csv"
+      csv_name: "soc-simulator-shift.csv"
     }
   };
 
@@ -286,7 +286,7 @@
     $app.className = "narrow";
     $app.innerHTML = `
       <section class="panel">
-        <h1>True Positive</h1>
+        <h1>SOC Simulator</h1>
         <h2>${esc(t("intro_title"))}</h2>
         <p>${esc(t("intro_text"))}</p>
         <div class="legend">

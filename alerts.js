@@ -1,4 +1,4 @@
-// True Positive: alert database.
+// SOC Simulator: alert database.
 // verdict: "attack" | "benign" | "fp"
 // actions: accepted actions, the first one is the best.
 // Rule names stay neutral: they say what fired, never what it means.

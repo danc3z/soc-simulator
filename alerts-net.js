@@ -1,4 +1,4 @@
-// True Positive: network alerts (NGFW, IDS, DNS). host = destination, src = source.
+// SOC Simulator: network alerts (NGFW, IDS, DNS). host = destination, src = source.
 (function () {
   const R = (ru, en) => ({ ru, en });
 

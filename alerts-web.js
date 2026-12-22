@@ -1,4 +1,4 @@
-// True Positive: web / WAF alerts. eid = OWASP CRS rule id, RATE, or ACCESS (web server access log).
+// SOC Simulator: web / WAF alerts. eid = OWASP CRS rule id, RATE, or ACCESS (web server access log).
 (function () {
   const R = (ru, en) => ({ ru, en });
 

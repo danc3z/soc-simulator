@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="assets/preview.png" alt="True Positive: SOC triage simulator" width="100%">
+<img src="assets/preview.png" alt="SOC Simulator: alert triage training" width="100%">
 
-# True Positive
+# SOC Simulator
 
 **A free SOC alert triage simulator that runs in your browser.**
 Work a night shift in a SIEM console and decide: attack, benign or false positive?
 
-### [▶ Play now](https://danc3z.github.io/true-positive/)
+### [▶ Play now](https://danc3z.github.io/soc-simulator/)
 
 ![Scenarios](https://img.shields.io/badge/scenarios-35-3ddc97?style=flat-square)
 ![Languages](https://img.shields.io/badge/lang-EN%20%7C%20RU-5aa9ff?style=flat-square)
@@ -87,7 +87,7 @@ All hosts, users, domains and IP addresses are fictional. External IPs come from
 
 © 2026 danc3z. **All rights reserved.** You are welcome to play the game for free and share the link. Copying, redistributing or using the game or its scenarios in courses, corporate training, hiring assessments or commercial products requires written permission. See [LICENSE](LICENSE).
 
-Interested in using True Positive for your team or course? [Get in touch](https://github.com/danc3z).
+Interested in using SOC Simulator for your team or course? [Get in touch](https://github.com/danc3z).
 
 ---
 

@@ -1,4 +1,4 @@
-// True Positive: EDR / endpoint alerts. Same rules as alerts.js: neutral rule names, raw facts, no long dashes.
+// SOC Simulator: EDR / endpoint alerts. Same rules as alerts.js: neutral rule names, raw facts, no long dashes.
 (function () {
   const R = (ru, en) => ({ ru, en });
   const ENC_A = "SQBFAFgAIAAoAE4AZQB3AC0ATwBiAGoAZQBjAHQAIABOAGUAdAAuAFcAZQBiAEMAbABpAGUAbgB0ACkALgBEAG8AdwBuAGwAbwBhAGQAUwB0AHIAaQBuAGcAKAAnAGgAdAB0AHAAOgAvAC8AMQA5ADgALgA1ADEALgAxADAAMAAuADIAMwAvAHUAcABkAC4AcABzADEAJwApAA==";
